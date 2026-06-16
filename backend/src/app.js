@@ -1,10 +1,27 @@
 import express from "express";
+import dotenv from "dotenv";
+import cors from "cors";
+
+dotenv.config();
+const NAME=process.env.SERVER_NAME;
+const VERSION=process.env.SERVER_VERSION;
+const DESCRIPTION=process.env.SERVER_DESCRIPTION;
+const PORT=process.env.SERVER_PORT;
+
 const app = express();
 
+app.use(cors());
+app.use(express.json());
+
 app.get('/', (req, res) => {
-  res.send('<h1>backend</h1>');
+  res.json ({
+    name: NAME,
+    version: VERSION,
+    description: DESCRIPTION,
+    puerto: PORT
+  });
 });
 
-app.listen(4000, () => {
-  console.log('Servidor funcionando');
+app.listen(PORT, () => {
+  console.log(`${NAME} ${VERSION} Ejecutandose en http://localhost:${PORT}`);
 });
