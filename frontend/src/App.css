@@ -1,0 +1,146 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  background: linear-gradient(
+    135deg,
+    #020617,
+    #0f172a,
+    #1e293b
+  );
+}
+
+.navbar{
+  padding:25px;
+  text-align:center;
+  color:white;
+}
+
+.navbar h1{
+  font-size:2rem;
+  font-weight:700;
+  letter-spacing:1px;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  gap:30px;
+  padding:40px;
+  flex-wrap:wrap;
+}
+
+/* Tarjeta del formulario */
+.formulario{
+  width:420px;
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,0.15);
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 20px 40px rgba(0,0,0,.4);
+}
+
+.campo{
+  display:flex;
+  flex-direction:column;
+  margin-bottom:18px;
+}
+
+.campo label{
+  color:#e2e8f0;
+  margin-bottom:8px;
+  font-weight:600;
+}
+
+.campo input,
+.campo select{
+  padding:14px;
+  border:none;
+  border-radius:12px;
+  background:#1e293b;
+  color:white;
+  font-size:15px;
+  outline:none;
+  border:1px solid rgba(255,255,255,.1);
+}
+
+.campo input::placeholder{
+  color:#94a3b8;
+}
+
+.campo input:focus,
+.campo select:focus{
+  box-shadow:0 0 0 3px #38bdf8;
+}
+
+
+/* Botón */
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(
+    135deg,
+    #2563eb,
+    #3b82f6
+  );
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:.3s;
+}
+
+button:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 20px rgba(37,99,235,.4);
+}
+
+
+/* Resultado oscuro */
+.resultado{
+  width:420px;
+  background:rgba(15,23,42,.85);
+  backdrop-filter:blur(15px);
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:20px;
+  padding:30px;
+  box-shadow:0 20px 40px rgba(0,0,0,.45);
+}
+
+.resultado h2{
+  color:#f8fafc;
+  margin-bottom:20px;
+}
+
+.resultado p{
+  margin-bottom:12px;
+  font-size:16px;
+  color:#cbd5e1;
+}
+
+.resultado strong{
+  color:#38bdf8;
+}
+
+
+/* Error */
+.error{
+  width:420px;
+  margin-top:15px;
+  padding:15px;
+  border-radius:12px;
+  background:rgba(220,38,38,.15);
+  border:1px solid rgba(248,113,113,.4);
+  color:#fca5a5;
+  text-align:center;
+  font-weight:600;
+}
