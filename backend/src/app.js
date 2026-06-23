@@ -3,6 +3,8 @@ import dotenv from "dotenv";
 import cors from "cors";
 
 import parqueoRouter from "./routes/parqueo.routes.js";
+import usuarioRouter from "./routes/usuario.routes.js";
+import loginRouter from "./routes/login.routes.js"
 
 dotenv.config();
 const NAME=process.env.SERVER_NAME;
@@ -27,6 +29,8 @@ app.get('/', (req, res) => {
 
 
 app.use ("/api/parqueo",parqueoRouter);
+app.use("/api/usuarios", usuarioRouter);
+app.use("/api/login", loginRouter);
 
 app.listen(PORT, () => {
   console.log(`${NAME} ${VERSION} Ejecutandose en http://localhost:${PORT}`);
