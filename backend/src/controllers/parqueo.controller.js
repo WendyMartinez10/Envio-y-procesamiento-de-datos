@@ -27,7 +27,7 @@ const total= h*tarifa;
     placa: placa,
     tipo: tipo,
     tarifa: tarifa,
-    tiempo: `${horas}:${minutos} `,
+    tiempo: `${horas} horas : ${minutos} minutos`,
     horasCobradas: h,
     total: total
   }); 
